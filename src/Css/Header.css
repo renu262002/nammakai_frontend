@@ -1,0 +1,240 @@
+/* ==========================================
+   NAVBAR
+========================================== */
+
+.nk-navbar {
+  min-height: 82px;
+
+  background: rgba(255, 255, 255, 0.98) !important;
+
+  border-bottom: 1px solid #edf0f3;
+
+  box-shadow: 0 3px 16px rgba(11, 45, 84, 0.05);
+
+  backdrop-filter: blur(12px);
+
+  z-index: 999;
+}
+
+/* ==========================================
+   BRAND
+========================================== */
+
+.nk-brand {
+  display: flex;
+  align-items: center;
+
+  margin-right: 30px;
+
+  font-size: 29px;
+  line-height: 1;
+  font-weight: 800;
+
+  cursor: pointer;
+}
+
+.nk-brand-blue {
+  color: #073b78;
+}
+
+.nk-brand-green {
+  color: #039447;
+}
+
+/* ==========================================
+   LOCATION
+========================================== */
+
+.nk-location {
+  align-items: center;
+
+  gap: 9px;
+
+  padding: 10px 15px;
+
+  border: 1px solid #e4e8ee;
+
+  border-radius: 10px;
+
+  background: #ffffff;
+
+  color: #253247;
+
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.nk-location-arrow {
+  color: #536272;
+
+  font-size: 13px;
+}
+
+/* ==========================================
+   NAV LINKS
+========================================== */
+
+.nk-navbar .navbar-nav {
+  gap: 5px;
+}
+
+.nk-nav-link,
+.nk-navbar .nav-link {
+  padding: 12px 13px !important;
+
+  color: #14213d !important;
+
+  font-size: 15px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition: color 0.2s ease;
+}
+
+.nk-nav-link:hover,
+.nk-navbar .nav-link:hover {
+  color: #078b4c !important;
+}
+
+.nk-nav-active {
+  position: relative;
+
+  color: #074f9f !important;
+}
+
+.nk-nav-active::after {
+  content: "";
+
+  position: absolute;
+
+  left: 12px;
+  right: 12px;
+  bottom: -15px;
+
+  height: 3px;
+
+  border-radius: 5px;
+
+  background: #0d58a8;
+}
+
+/* ==========================================
+   SERVICES DROPDOWN
+========================================== */
+
+.nk-services-dropdown .dropdown-menu {
+  width: 300px;
+
+  padding: 10px;
+
+  border: none;
+  border-radius: 12px;
+
+  background: #ffffff;
+
+  box-shadow: 0 14px 35px rgba(15, 37, 63, 0.15);
+}
+
+.nk-services-dropdown .dropdown-item {
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  padding: 10px 13px;
+
+  border-radius: 8px;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  white-space: normal;
+}
+
+.nk-services-dropdown .dropdown-item:hover {
+  color: #087b4f;
+
+  background: #effaf5;
+}
+
+.nk-dropdown-icon {
+  width: 25px;
+
+  text-align: center;
+
+  font-size: 18px;
+}
+
+/* ==========================================
+   PROFILE ICON
+========================================== */
+
+.nk-profile-icon {
+  display: flex !important;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 42px;
+  height: 42px;
+
+  margin-left: 7px;
+
+  padding: 0 !important;
+
+  border: 1px solid #d9e1eb;
+
+  border-radius: 50%;
+
+  background: #ffffff;
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 991px) {
+  .nk-navbar .navbar-collapse {
+    margin-top: 12px;
+
+    padding: 15px;
+
+    border-radius: 12px;
+
+    background: #ffffff;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  }
+
+  .nk-profile-icon {
+    width: auto;
+    height: auto;
+
+    margin-left: 0;
+
+    border: none;
+  }
+
+  .nk-nav-active::after {
+    display: none;
+  }
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 576px) {
+  .nk-navbar {
+    min-height: 65px;
+  }
+
+  .nk-brand {
+    margin-right: 0;
+
+    font-size: 22px;
+  }
+}
