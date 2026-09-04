@@ -1,9 +1,16 @@
-import React, { useState } from "react";
-import { useLocation, useNavigate } from "react-router-dom";
+import React, {
+  useEffect,
+  useState,
+} from "react";
+
+import {
+  useLocation,
+  useNavigate,
+} from "react-router-dom";
 
 import Container from "react-bootstrap/Container";
 
-import Header from "../Pages/Header"
+import Header from "../Pages/Header";
 import "../Css/Servicepage.css";
 
 
@@ -25,14 +32,39 @@ const servicesData = {
     visitCharge: 99,
 
     issues: [
-      { id: "tap-leakage", icon: "🚰", name: "Tap Leakage" },
-      { id: "pipe-leakage", icon: "🔧", name: "Pipe Leakage" },
-      { id: "sink-blockage", icon: "🚿", name: "Sink Blockage" },
-      { id: "toilet-repair", icon: "🚽", name: "Toilet Repair" },
-      { id: "bathroom-fitting", icon: "🛁", name: "Bathroom Fitting" },
-      { id: "other", icon: "•••", name: "Other" },
+      {
+        id: "tap-leakage",
+        icon: "🚰",
+        name: "Tap Leakage",
+      },
+      {
+        id: "pipe-leakage",
+        icon: "🔧",
+        name: "Pipe Leakage",
+      },
+      {
+        id: "sink-blockage",
+        icon: "🚿",
+        name: "Sink Blockage",
+      },
+      {
+        id: "toilet-repair",
+        icon: "🚽",
+        name: "Toilet Repair",
+      },
+      {
+        id: "bathroom-fitting",
+        icon: "🛁",
+        name: "Bathroom Fitting",
+      },
+      {
+        id: "other",
+        icon: "•••",
+        name: "Other",
+      },
     ],
   },
+
 
   "home-cleaning": {
     name: "Home Cleaning",
@@ -47,14 +79,39 @@ const servicesData = {
     visitCharge: 299,
 
     issues: [
-      { id: "full-home-cleaning", icon: "🏠", name: "Full Home Cleaning" },
-      { id: "bathroom-cleaning", icon: "🚿", name: "Bathroom Cleaning" },
-      { id: "kitchen-cleaning", icon: "🍳", name: "Kitchen Cleaning" },
-      { id: "floor-cleaning", icon: "🧹", name: "Floor Cleaning" },
-      { id: "sofa-cleaning", icon: "🛋️", name: "Sofa Cleaning" },
-      { id: "other", icon: "•••", name: "Other" },
+      {
+        id: "full-home-cleaning",
+        icon: "🏠",
+        name: "Full Home Cleaning",
+      },
+      {
+        id: "bathroom-cleaning",
+        icon: "🚿",
+        name: "Bathroom Cleaning",
+      },
+      {
+        id: "kitchen-cleaning",
+        icon: "🍳",
+        name: "Kitchen Cleaning",
+      },
+      {
+        id: "floor-cleaning",
+        icon: "🧹",
+        name: "Floor Cleaning",
+      },
+      {
+        id: "sofa-cleaning",
+        icon: "🛋️",
+        name: "Sofa Cleaning",
+      },
+      {
+        id: "other",
+        icon: "•••",
+        name: "Other",
+      },
     ],
   },
+
 
   "tank-cleaning": {
     name: "Water Tank Cleaning",
@@ -69,12 +126,29 @@ const servicesData = {
     visitCharge: 399,
 
     issues: [
-      { id: "overhead-tank", icon: "💧", name: "Overhead Tank" },
-      { id: "underground-tank", icon: "💧", name: "Underground Tank" },
-      { id: "multiple-tanks", icon: "🚿", name: "Multiple Tanks" },
-      { id: "other", icon: "•••", name: "Other" },
+      {
+        id: "overhead-tank",
+        icon: "💧",
+        name: "Overhead Tank",
+      },
+      {
+        id: "underground-tank",
+        icon: "💧",
+        name: "Underground Tank",
+      },
+      {
+        id: "multiple-tanks",
+        icon: "🚿",
+        name: "Multiple Tanks",
+      },
+      {
+        id: "other",
+        icon: "•••",
+        name: "Other",
+      },
     ],
   },
+
 
   carpentry: {
     name: "Carpentry",
@@ -89,14 +163,39 @@ const servicesData = {
     visitCharge: 149,
 
     issues: [
-      { id: "door-repair", icon: "🚪", name: "Door Repair" },
-      { id: "cot-repair", icon: "🛏️", name: "Cot Repair" },
-      { id: "cupboard-repair", icon: "🗄️", name: "Cupboard Repair" },
-      { id: "furniture-repair", icon: "🪑", name: "Furniture Repair" },
-      { id: "furniture-assembly", icon: "🔨", name: "Furniture Assembly" },
-      { id: "other", icon: "•••", name: "Other" },
+      {
+        id: "door-repair",
+        icon: "🚪",
+        name: "Door Repair",
+      },
+      {
+        id: "cot-repair",
+        icon: "🛏️",
+        name: "Cot Repair",
+      },
+      {
+        id: "cupboard-repair",
+        icon: "🗄️",
+        name: "Cupboard Repair",
+      },
+      {
+        id: "furniture-repair",
+        icon: "🪑",
+        name: "Furniture Repair",
+      },
+      {
+        id: "furniture-assembly",
+        icon: "🔨",
+        name: "Furniture Assembly",
+      },
+      {
+        id: "other",
+        icon: "•••",
+        name: "Other",
+      },
     ],
   },
+
 
   "ro-service": {
     name: "RO Service",
@@ -111,14 +210,39 @@ const servicesData = {
     visitCharge: 149,
 
     issues: [
-      { id: "general-service", icon: "⚙️", name: "General Service" },
-      { id: "filter-replacement", icon: "💧", name: "Filter Replacement" },
-      { id: "water-leakage", icon: "🚰", name: "Water Leakage" },
-      { id: "low-water-flow", icon: "💦", name: "Low Water Flow" },
-      { id: "installation", icon: "🛠️", name: "Installation" },
-      { id: "other", icon: "•••", name: "Other" },
+      {
+        id: "general-service",
+        icon: "⚙️",
+        name: "General Service",
+      },
+      {
+        id: "filter-replacement",
+        icon: "💧",
+        name: "Filter Replacement",
+      },
+      {
+        id: "water-leakage",
+        icon: "🚰",
+        name: "Water Leakage",
+      },
+      {
+        id: "low-water-flow",
+        icon: "💦",
+        name: "Low Water Flow",
+      },
+      {
+        id: "installation",
+        icon: "🛠️",
+        name: "Installation",
+      },
+      {
+        id: "other",
+        icon: "•••",
+        name: "Other",
+      },
     ],
   },
+
 
   "appliance-repair": {
     name: "Appliance Repair",
@@ -133,17 +257,39 @@ const servicesData = {
     visitCharge: 149,
 
     issues: [
-      { id: "washing-machine", icon: "🧺", name: "Washing Machine" },
-      { id: "mixer", icon: "⚙️", name: "Mixer" },
-      { id: "grinder", icon: "⚙️", name: "Grinder" },
-      { id: "not-switching-on", icon: "🔌", name: "Not Switching On" },
-      { id: "other", icon: "•••", name: "Other" },
+      {
+        id: "washing-machine",
+        icon: "🧺",
+        name: "Washing Machine",
+      },
+      {
+        id: "mixer",
+        icon: "⚙️",
+        name: "Mixer",
+      },
+      {
+        id: "grinder",
+        icon: "⚙️",
+        name: "Grinder",
+      },
+      {
+        id: "not-switching-on",
+        icon: "🔌",
+        name: "Not Switching On",
+      },
+      {
+        id: "other",
+        icon: "•••",
+        name: "Other",
+      },
     ],
   },
 
+
   "bike-mechanic": {
     name: "Bike Mechanic",
-    title: "Bike Mechanic & Roadside Assistance",
+    title:
+      "Bike Mechanic & Roadside Assistance",
 
     description:
       "Quick roadside bike assistance and trusted mechanic support around Tenkasi.",
@@ -154,18 +300,44 @@ const servicesData = {
     visitCharge: 149,
 
     issues: [
-      { id: "bike-not-starting", icon: "🏍️", name: "Bike Not Starting" },
-      { id: "battery-problem", icon: "🔋", name: "Battery Problem" },
-      { id: "puncture", icon: "🛞", name: "Puncture" },
-      { id: "chain-problem", icon: "⛓️", name: "Chain Problem" },
-      { id: "brake-problem", icon: "⚙️", name: "Brake Problem" },
-      { id: "other", icon: "•••", name: "Other" },
+      {
+        id: "bike-not-starting",
+        icon: "🏍️",
+        name: "Bike Not Starting",
+      },
+      {
+        id: "battery-problem",
+        icon: "🔋",
+        name: "Battery Problem",
+      },
+      {
+        id: "puncture",
+        icon: "🛞",
+        name: "Puncture",
+      },
+      {
+        id: "chain-problem",
+        icon: "⛓️",
+        name: "Chain Problem",
+      },
+      {
+        id: "brake-problem",
+        icon: "⚙️",
+        name: "Brake Problem",
+      },
+      {
+        id: "other",
+        icon: "•••",
+        name: "Other",
+      },
     ],
   },
 
+
   "car-mechanic": {
     name: "Car Mechanic",
-    title: "Car Mechanic & Roadside Assistance",
+    title:
+      "Car Mechanic & Roadside Assistance",
 
     description:
       "Fast roadside assistance and trusted local mechanic support for your car.",
@@ -176,13 +348,34 @@ const servicesData = {
     visitCharge: 199,
 
     issues: [
-      { id: "car-not-starting", icon: "🚗", name: "Car Not Starting" },
-      { id: "battery-jump-start", icon: "🔋", name: "Battery Jump Start" },
-      { id: "tyre-puncture", icon: "🛞", name: "Tyre / Puncture" },
-      { id: "starting-trouble", icon: "⚙️", name: "Starting Trouble" },
-      { id: "other", icon: "•••", name: "Other" },
+      {
+        id: "car-not-starting",
+        icon: "🚗",
+        name: "Car Not Starting",
+      },
+      {
+        id: "battery-jump-start",
+        icon: "🔋",
+        name: "Battery Jump Start",
+      },
+      {
+        id: "tyre-puncture",
+        icon: "🛞",
+        name: "Tyre / Puncture",
+      },
+      {
+        id: "starting-trouble",
+        icon: "⚙️",
+        name: "Starting Trouble",
+      },
+      {
+        id: "other",
+        icon: "•••",
+        name: "Other",
+      },
     ],
   },
+
 
   "packers-movers": {
     name: "Packers & Movers",
@@ -197,12 +390,36 @@ const servicesData = {
     visitCharge: "Quote",
 
     issues: [
-      { id: "1-bhk", icon: "🏠", name: "1 BHK Shifting" },
-      { id: "2-bhk", icon: "🏠", name: "2 BHK Shifting" },
-      { id: "3-bhk", icon: "🏠", name: "3 BHK Shifting" },
-      { id: "office-shifting", icon: "🏢", name: "Office Shifting" },
-      { id: "single-item", icon: "📦", name: "Single Item" },
-      { id: "other", icon: "•••", name: "Other" },
+      {
+        id: "1-bhk",
+        icon: "🏠",
+        name: "1 BHK Shifting",
+      },
+      {
+        id: "2-bhk",
+        icon: "🏠",
+        name: "2 BHK Shifting",
+      },
+      {
+        id: "3-bhk",
+        icon: "🏠",
+        name: "3 BHK Shifting",
+      },
+      {
+        id: "office-shifting",
+        icon: "🏢",
+        name: "Office Shifting",
+      },
+      {
+        id: "single-item",
+        icon: "📦",
+        name: "Single Item",
+      },
+      {
+        id: "other",
+        icon: "•••",
+        name: "Other",
+      },
     ],
   },
 };
@@ -210,111 +427,161 @@ const servicesData = {
 
 /* ======================================================
    COMPONENT
-   (No :serviceId route param. The page lives at the single
-   "/service" route. Which service to show comes in through
-   router state — e.g. navigate("/service", { state:
-   { serviceId: "plumbing" } }) — and is then kept in local
-   component state so it can also be switched from the
-   dropdown inside this page without changing the URL.)
 ====================================================== */
 
 const ServicesPage = () => {
   const navigate = useNavigate();
   const location = useLocation();
 
-  const initialServiceId =
-    (location.state && location.state.serviceId) || "plumbing";
 
-  const [currentServiceId, setCurrentServiceId] = useState(
-    servicesData[initialServiceId] ? initialServiceId : "plumbing"
+  const serviceFromLocation =
+    location.state?.serviceId ||
+    "plumbing";
+
+
+  const initialServiceId =
+    servicesData[serviceFromLocation]
+      ? serviceFromLocation
+      : "plumbing";
+
+
+  const [
+    currentServiceId,
+    setCurrentServiceId,
+  ] = useState(
+    initialServiceId
   );
 
+
   const currentService =
-    servicesData[currentServiceId] || servicesData.plumbing;
-
-  const [selectedIssue, setSelectedIssue] = useState(currentService.issues[0]);
-
-
-  /* ======================================================
-     CHANGE SERVICE
-     Instead of navigating to a new URL, just swap the
-     service shown on this same page.
-  ====================================================== */
-
-  const handleChangeService = (slug) => {
-    const nextService = servicesData[slug] || servicesData.plumbing;
-
-    setCurrentServiceId(slug);
-    setSelectedIssue(nextService.issues[0]);
-  };
+    servicesData[currentServiceId] ||
+    servicesData.plumbing;
 
 
-  /* ======================================================
-     SELECT ISSUE
-  ====================================================== */
+  const [
+    selectedIssue,
+    setSelectedIssue,
+  ] = useState(
+    currentService.issues[0]
+  );
 
-  const handleIssueSelect = (issue) => {
+
+  /* ==========================================
+     UPDATE SERVICE
+  ========================================== */
+
+  useEffect(() => {
+    const nextServiceId =
+      servicesData[
+        serviceFromLocation
+      ]
+        ? serviceFromLocation
+        : "plumbing";
+
+
+    const nextService =
+      servicesData[
+        nextServiceId
+      ];
+
+
+    setCurrentServiceId(
+      nextServiceId
+    );
+
+
+    setSelectedIssue(
+      nextService.issues[0]
+    );
+
+  }, [serviceFromLocation]);
+
+
+  /* ==========================================
+     ISSUE SELECT
+  ========================================== */
+
+  const handleIssueSelect = (
+    issue
+  ) => {
     setSelectedIssue(issue);
   };
 
 
-  /* ======================================================
-     BOOKING
-  ====================================================== */
+  /* ==========================================
+     CONTINUE BOOKING
+  ========================================== */
 
   const handleContinueBooking = () => {
+
     navigate(
-      `/booking?service=${currentServiceId}&issue=${selectedIssue.id}`
+      "/booking",
+      {
+        state: {
+          serviceId:
+            currentServiceId,
+
+          service:
+            currentService,
+
+          issue:
+            selectedIssue,
+        },
+      }
     );
+
   };
 
 
   return (
     <div className="service-page">
 
-      {/* ==================================================
-          HEADER (shared)
-      ================================================== */}
-
       <Header />
 
-
-      {/* ==================================================
-          MAIN PAGE
-      ================================================== */}
 
       <main className="service-main">
 
         <Container>
 
-          {/* =================================================
-              BREADCRUMB
-          ================================================= */}
+
+          {/* BREADCRUMB */}
 
           <div className="service-breadcrumb-row">
 
             <div className="service-breadcrumb">
 
-              <button type="button" onClick={() => navigate("/")}>
+              <button
+                type="button"
+                onClick={() =>
+                  navigate("/")
+                }
+              >
                 🏠 Home
               </button>
 
               <span>›</span>
 
-              <button type="button" onClick={() => navigate("/service")}>
+              <span>
                 Services
-              </button>
+              </span>
 
               <span>›</span>
 
-              <strong>{currentService.name}</strong>
+              <strong>
+                {
+                  currentService.name
+                }
+              </strong>
 
             </div>
+
 
             <button
               type="button"
               className="back-services-button"
-              onClick={() => navigate("/service")}
+              onClick={() =>
+                navigate("/")
+              }
             >
               ← Back to Services
             </button>
@@ -322,137 +589,269 @@ const ServicesPage = () => {
           </div>
 
 
-          {/* =================================================
-              CONTENT
-          ================================================= */}
+          {/* CONTENT */}
 
           <div className="service-content-grid">
 
-            {/* LEFT ISSUES */}
+
+            {/* ISSUES */}
 
             <aside className="service-issues-panel">
 
-              <h2>Common {currentService.name} Issues</h2>
+              <h2>
+                Common{" "}
+                {
+                  currentService.name
+                }{" "}
+                Issues
+              </h2>
+
 
               <div className="service-issues-list">
 
-                {currentService.issues.map((issue) => (
+                {currentService.issues.map(
+                  (issue) => (
 
-                  <button
-                    type="button"
-                    key={issue.id}
-                    className={`service-issue-button ${
-                      selectedIssue.id === issue.id ? "active" : ""
-                    }`}
-                    onClick={() => handleIssueSelect(issue)}
-                  >
+                    <button
+                      type="button"
+                      key={issue.id}
+                      className={
+                        `service-issue-button ${
+                          selectedIssue.id ===
+                          issue.id
+                            ? "active"
+                            : ""
+                        }`
+                      }
+                      onClick={() =>
+                        handleIssueSelect(
+                          issue
+                        )
+                      }
+                    >
 
-                    <span className="service-issue-icon">{issue.icon}</span>
+                      <span className="service-issue-icon">
+                        {
+                          issue.icon
+                        }
+                      </span>
 
-                    <span className="service-issue-name">{issue.name}</span>
+                      <span className="service-issue-name">
+                        {
+                          issue.name
+                        }
+                      </span>
 
-                    <span className="service-issue-arrow">›</span>
+                      <span className="service-issue-arrow">
+                        ›
+                      </span>
 
-                  </button>
+                    </button>
 
-                ))}
+                  )
+                )}
 
               </div>
 
             </aside>
 
 
-            {/* SERVICE CARD */}
+            {/* DETAILS */}
 
             <section className="service-details-card">
 
               <div className="service-detail-grid">
 
+
                 <div className="service-image-wrapper">
-                  <img src={currentService.image} alt={currentService.name} />
+
+                  <img
+                    src={
+                      currentService.image
+                    }
+                    alt={
+                      currentService.name
+                    }
+                  />
+
                 </div>
+
 
                 <div className="service-information">
 
-                  <h1>{currentService.title}</h1>
+                  <h1>
+                    {
+                      currentService.title
+                    }
+                  </h1>
+
 
                   <p className="service-description">
-                    {currentService.description}
+                    {
+                      currentService.description
+                    }
                   </p>
+
 
                   {/* PRICE */}
 
                   <div className="service-price-box">
 
                     <span>
-                      {currentService.visitCharge === "Quote"
-                        ? "Pricing"
-                        : "Visit Charge"}
+
+                      {
+                        currentService.visitCharge ===
+                        "Quote"
+                          ? "Pricing"
+                          : "Visit Charge"
+                      }
+
                     </span>
 
-                    {currentService.visitCharge === "Quote" ? (
 
-                      <div className="quotation-text">Request Quote</div>
+                    {
+                      currentService.visitCharge ===
+                      "Quote" ? (
 
-                    ) : (
+                        <div className="quotation-text">
 
-                      <div className="service-price">
-                        <strong>₹{currentService.visitCharge}</strong>
-                        <small>Per Visit</small>
-                      </div>
+                          Request Quote
 
-                    )}
+                        </div>
+
+                      ) : (
+
+                        <div className="service-price">
+
+                          <strong>
+                            ₹
+                            {
+                              currentService.visitCharge
+                            }
+                          </strong>
+
+                          <small>
+                            Per Visit
+                          </small>
+
+                        </div>
+
+                      )
+                    }
 
                   </div>
 
+
                   {/* BENEFITS */}
 
-                  <div className="benefits-heading">Service Benefits</div>
+                  <div className="benefits-heading">
+                    Service Benefits
+                  </div>
+
 
                   <div className="service-benefits-list">
 
                     <div className="service-benefit">
-                      <span className="benefit-icon">👥</span>
+
+                      <span className="benefit-icon">
+                        👥
+                      </span>
+
                       <div>
-                        <strong>Experienced Experts</strong>
-                        <p>Skilled and verified professionals.</p>
+                        <strong>
+                          Experienced Experts
+                        </strong>
+
+                        <p>
+                          Skilled and verified
+                          professionals.
+                        </p>
                       </div>
+
                     </div>
 
-                    <div className="service-benefit">
-                      <span className="benefit-icon">✓</span>
-                      <div>
-                        <strong>Quality Service</strong>
-                        <p>Trusted workmanship and reliable support.</p>
-                      </div>
-                    </div>
 
                     <div className="service-benefit">
-                      <span className="benefit-icon">👍</span>
+
+                      <span className="benefit-icon">
+                        ✓
+                      </span>
+
                       <div>
-                        <strong>Customer Satisfaction</strong>
-                        <p>Professional and transparent service experience.</p>
+                        <strong>
+                          Quality Service
+                        </strong>
+
+                        <p>
+                          Trusted workmanship
+                          and reliable support.
+                        </p>
                       </div>
+
+                    </div>
+
+
+                    <div className="service-benefit">
+
+                      <span className="benefit-icon">
+                        👍
+                      </span>
+
+                      <div>
+                        <strong>
+                          Customer Satisfaction
+                        </strong>
+
+                        <p>
+                          Professional and
+                          transparent service.
+                        </p>
+                      </div>
+
                     </div>
 
                   </div>
 
-                  {/* SELECTED ISSUE */}
+
+                  {/* SELECTED */}
 
                   <div className="selected-issue">
-                    <span>Selected Service:</span>
-                    <strong>{selectedIssue.name}</strong>
+
+                    <span>
+                      Selected Service:
+                    </span>
+
+                    <strong>
+                      {
+                        selectedIssue.icon
+                      }
+                      {" "}
+                      {
+                        selectedIssue.name
+                      }
+                    </strong>
+
                   </div>
+
 
                   {/* CONTINUE */}
 
                   <button
                     type="button"
                     className="continue-booking-button"
-                    onClick={handleContinueBooking}
+                    onClick={
+                      handleContinueBooking
+                    }
                   >
-                    <span>Continue Booking</span>
-                    <span>→</span>
+
+                    <span>
+                      Continue Booking
+                    </span>
+
+                    <span>
+                      →
+                    </span>
+
                   </button>
 
                 </div>
@@ -464,41 +863,70 @@ const ServicesPage = () => {
           </div>
 
 
-          {/* =================================================
-              BOTTOM TRUST SECTION
-          ================================================= */}
+          {/* TRUST */}
 
           <section className="service-trust-section">
 
             <div className="trust-detail">
               <span>🛡️</span>
+
               <div>
-                <strong>Verified Professionals</strong>
-                <p>Trusted and verified experts.</p>
+                <strong>
+                  Verified Professionals
+                </strong>
+
+                <p>
+                  Trusted and verified
+                  experts.
+                </p>
               </div>
             </div>
+
 
             <div className="trust-detail">
               <span>⏱️</span>
+
               <div>
-                <strong>Quick Booking</strong>
-                <p>Book in just a few minutes.</p>
+                <strong>
+                  Quick Booking
+                </strong>
+
+                <p>
+                  Book in just a few
+                  minutes.
+                </p>
               </div>
             </div>
+
 
             <div className="trust-detail">
               <span>🎧</span>
+
               <div>
-                <strong>Local Support</strong>
-                <p>Support whenever you need it.</p>
+                <strong>
+                  Local Support
+                </strong>
+
+                <p>
+                  Support whenever you
+                  need it.
+                </p>
               </div>
             </div>
 
+
             <div className="trust-detail">
               <span>✅</span>
+
               <div>
-                <strong>Reliable Service</strong>
-                <p>Professional service experience.</p>
+                <strong>
+                  Reliable Service
+                </strong>
+
+                <p>
+                  Professional service
+                  experience.
+                </p>
               </div>
             </div>
 
@@ -508,10 +936,6 @@ const ServicesPage = () => {
 
       </main>
 
-
-      {/* ==================================================
-          FOOTER
-      ================================================== */}
 
       <footer className="service-footer">
 
@@ -547,5 +971,6 @@ const ServicesPage = () => {
     </div>
   );
 };
+
 
 export default ServicesPage;
