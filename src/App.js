@@ -5,6 +5,9 @@ import MyBookingPage from '../src/Pages/MyBookingPage';
 import SupportPage from '../src/Pages/SupportPage';
 import BookingPage from "../src/Pages/BookingPage";
 import EmergencyBookingPage from "../src/Pages/EmergencyBookingPage";
+import SignupPage from "../src/Pages/SignupPage";
+import LoginPage from "../src/Pages/LoginPage";
+import Admindashboardpage from "../src/AdminDashboard/Admindashboardpage";
 
 function App() {
   return (
@@ -17,6 +20,9 @@ function App() {
       <Route path="/support" element={<SupportPage />} />
       <Route path="/booking" element={<BookingPage />} />
       <Route path="/emergencybooking" element={<EmergencyBookingPage/>} />
+      <Route path="/signup" element={<SignupPage/>} />
+      <Route path="/login" element={<LoginPage/>} />
+      <Route path="/admindashboard" element={<Admindashboardpage/>} />
       
      </Routes>
      </BrowserRouter>
