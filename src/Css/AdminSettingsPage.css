@@ -1,0 +1,1318 @@
+/* =========================================================
+   PAGE
+========================================================= */
+
+.settings2-page {
+  width: 100%;
+  min-width: 0;
+
+  padding: 27px;
+
+  background: #f5f8fc;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.settings2-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 20px;
+
+  margin-bottom: 20px;
+}
+
+
+.settings2-breadcrumb {
+  margin: 0 0 7px;
+
+  color: #8493a6;
+
+  font-size: 10px;
+}
+
+
+.settings2-header h1 {
+  margin: 0;
+
+  color: #15345d;
+
+  font-size: 29px;
+
+  font-weight: 800;
+}
+
+
+.settings2-header > div:first-child > p:last-child {
+  margin: 7px 0 0;
+
+  color: #6e8095;
+
+  font-size: 12px;
+}
+
+
+/* =========================================================
+   HEADER BUTTONS
+========================================================= */
+
+.settings2-header-actions {
+  display: flex;
+  align-items: center;
+
+  gap: 9px;
+}
+
+
+.settings2-reset,
+.settings2-save {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 7px;
+
+  height: 43px;
+
+  padding: 0 16px;
+
+  border-radius: 8px;
+
+  font-size: 10px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+
+.settings2-reset {
+  border: 1px solid #d5e1ec;
+
+  background: #ffffff;
+
+  color: #567088;
+}
+
+
+.settings2-reset:hover {
+  background: #f1f6fa;
+}
+
+
+.settings2-save {
+  border: none;
+
+  background:
+    linear-gradient(
+      135deg,
+      #1989f3,
+      #0869d7
+    );
+
+  color: #ffffff;
+
+  box-shadow:
+    0 7px 17px
+    rgba(9, 108, 216, 0.18);
+}
+
+
+.settings2-save.saved {
+  background:
+    linear-gradient(
+      135deg,
+      #17b16c,
+      #078e50
+    );
+}
+
+
+/* =========================================================
+   ADMIN BANNER
+========================================================= */
+
+.settings2-admin-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 25px;
+
+  padding: 20px;
+
+  margin-bottom: 18px;
+
+  border: 1px solid #dce7f0;
+
+  border-radius: 13px;
+
+  background:
+    linear-gradient(
+      120deg,
+      #ffffff,
+      #f1f8ff
+    );
+
+  box-shadow:
+    0 4px 14px
+    rgba(21, 52, 82, 0.035);
+}
+
+
+/* =========================================================
+   PROFILE
+========================================================= */
+
+.settings2-admin-profile {
+  display: flex;
+  align-items: center;
+
+  gap: 13px;
+}
+
+
+.settings2-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 57px;
+  height: 57px;
+
+  flex-shrink: 0;
+
+  border-radius: 15px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #1689f2,
+      #075aaa
+    );
+
+  color: #ffffff;
+
+  font-size: 19px;
+
+  font-weight: 800;
+
+  box-shadow:
+    0 6px 14px
+    rgba(20, 112, 201, 0.2);
+}
+
+
+.settings2-admin-profile span {
+  color: #788b9f;
+
+  font-size: 8px;
+
+  font-weight: 700;
+
+  text-transform: uppercase;
+
+  letter-spacing: 0.5px;
+}
+
+
+.settings2-admin-profile h2 {
+  margin: 4px 0 0;
+
+  color: #193b60;
+
+  font-size: 16px;
+}
+
+
+.settings2-admin-profile p {
+  margin: 4px 0 0;
+
+  color: #75899e;
+
+  font-size: 8px;
+}
+
+
+/* =========================================================
+   STATUS
+========================================================= */
+
+.settings2-account-status {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, minmax(115px, 1fr));
+
+  gap: 8px;
+}
+
+
+.settings2-account-status > div {
+  display: grid;
+
+  grid-template-columns:
+    30px 1fr;
+
+  align-items: center;
+
+  column-gap: 8px;
+
+  min-width: 120px;
+
+  padding: 10px;
+
+  border: 1px solid #e1e9f0;
+
+  border-radius: 9px;
+
+  background: #ffffff;
+}
+
+
+.settings2-account-status svg {
+  grid-row: 1 / 3;
+
+  color: #0c8e54;
+
+  font-size: 18px;
+}
+
+
+.settings2-account-status span {
+  color: #8a99a9;
+
+  font-size: 7px;
+}
+
+
+.settings2-account-status strong {
+  margin-top: 1px;
+
+  color: #304d68;
+
+  font-size: 9px;
+}
+
+
+/* =========================================================
+   MAIN GRID
+========================================================= */
+
+.settings2-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  align-items: start;
+
+  gap: 15px;
+}
+
+
+/* =========================================================
+   CARD
+========================================================= */
+
+.settings2-card {
+  min-width: 0;
+
+  padding: 18px;
+
+  border: 1px solid #e0e8ef;
+
+  border-radius: 12px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 3px 12px
+    rgba(23, 52, 82, 0.025);
+}
+
+
+.settings2-business-card {
+  grid-column: 1 / -1;
+}
+
+
+/* =========================================================
+   CARD HEADING
+========================================================= */
+
+.settings2-card-heading {
+  display: flex;
+  align-items: center;
+
+  gap: 11px;
+
+  padding-bottom: 14px;
+
+  margin-bottom: 16px;
+
+  border-bottom:
+    1px solid #edf1f5;
+}
+
+
+.settings2-card-heading h3 {
+  margin: 0;
+
+  color: #203f5e;
+
+  font-size: 14px;
+}
+
+
+.settings2-card-heading p {
+  margin: 4px 0 0;
+
+  color: #8192a4;
+
+  font-size: 8px;
+}
+
+
+/* =========================================================
+   ICONS
+========================================================= */
+
+.settings2-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 42px;
+  height: 42px;
+
+  flex-shrink: 0;
+
+  border-radius: 10px;
+
+  font-size: 18px;
+}
+
+
+.settings2-icon.blue {
+  background: #e6f2ff;
+  color: #1872d0;
+}
+
+
+.settings2-icon.orange {
+  background: #fff1dc;
+  color: #da8714;
+}
+
+
+.settings2-icon.green {
+  background: #e0f8eb;
+  color: #099855;
+}
+
+
+.settings2-icon.purple {
+  background: #f0e8ff;
+  color: #7542ce;
+}
+
+
+.settings2-icon.yellow {
+  background: #fff4d9;
+  color: #dd930b;
+}
+
+
+.settings2-icon.red {
+  background: #ffe5e8;
+  color: #d9424e;
+}
+
+
+/* =========================================================
+   FORM
+========================================================= */
+
+.settings2-form-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 13px;
+}
+
+
+.settings2-field.full {
+  grid-column: 1 / -1;
+}
+
+
+.settings2-field label {
+  display: block;
+
+  margin-bottom: 6px;
+
+  color: #425c76;
+
+  font-size: 8px;
+
+  font-weight: 800;
+}
+
+
+.settings2-field > input {
+  width: 100%;
+
+  height: 41px;
+
+  padding: 0 11px;
+
+  border: 1px solid #d9e3ec;
+
+  border-radius: 8px;
+
+  outline: none;
+
+  background: #fbfdff;
+
+  color: #405970;
+
+  font-size: 10px;
+}
+
+
+.settings2-field > input:focus {
+  border-color: #2084e4;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 0 0 3px
+    rgba(32, 132, 228, 0.06);
+}
+
+
+/* =========================================================
+   ICON INPUT
+========================================================= */
+
+.settings2-input-icon {
+  position: relative;
+}
+
+
+.settings2-input-icon svg {
+  position: absolute;
+
+  top: 50%;
+  left: 12px;
+
+  transform: translateY(-50%);
+
+  color: #688098;
+
+  font-size: 14px;
+}
+
+
+.settings2-input-icon input {
+  width: 100%;
+
+  height: 41px;
+
+  padding:
+    0 11px
+    0 37px;
+
+  border: 1px solid #d9e3ec;
+
+  border-radius: 8px;
+
+  outline: none;
+
+  background: #fbfdff;
+
+  color: #405970;
+
+  font-size: 10px;
+}
+
+
+.settings2-input-icon input:focus {
+  border-color: #2084e4;
+
+  background: #ffffff;
+}
+
+
+/* =========================================================
+   SMALL FIELD
+========================================================= */
+
+.settings2-small-field {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 15px;
+
+  padding: 12px;
+
+  margin-bottom: 12px;
+
+  border-radius: 9px;
+
+  background: #f7f9fc;
+}
+
+
+.settings2-small-field > div:first-child {
+  display: flex;
+  flex-direction: column;
+}
+
+
+.settings2-small-field label {
+  color: #344e68;
+
+  font-size: 9px;
+
+  font-weight: 800;
+}
+
+
+.settings2-small-field > div:first-child span {
+  margin-top: 3px;
+
+  color: #8a99a8;
+
+  font-size: 7px;
+}
+
+
+/* =========================================================
+   UNIT INPUT
+========================================================= */
+
+.settings2-unit-input {
+  display: flex;
+
+  width: 120px;
+  height: 37px;
+
+  overflow: hidden;
+
+  border: 1px solid #d8e2eb;
+
+  border-radius: 7px;
+
+  background: #ffffff;
+}
+
+
+.settings2-unit-input.full {
+  width: 100%;
+}
+
+
+.settings2-unit-input input {
+  width: 100%;
+
+  min-width: 0;
+
+  padding: 0 9px;
+
+  border: none;
+
+  outline: none;
+
+  color: #405970;
+
+  font-size: 9px;
+}
+
+
+.settings2-unit-input > span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0 10px;
+
+  border-left:
+    1px solid #e0e7ee;
+
+  background: #f3f6f9;
+
+  color: #708398;
+
+  font-size: 7px;
+
+  font-weight: 800;
+}
+
+
+/* =========================================================
+   OPTIONS
+========================================================= */
+
+.settings2-option-list {
+  overflow: hidden;
+
+  border: 1px solid #e5ebf1;
+
+  border-radius: 9px;
+}
+
+
+.settings2-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 15px;
+
+  min-height: 64px;
+
+  padding: 11px 13px;
+
+  border-bottom:
+    1px solid #edf1f5;
+}
+
+
+.settings2-option:last-child {
+  border-bottom: none;
+}
+
+
+.settings2-option.single {
+  margin-top: 15px;
+
+  border:
+    1px solid #e5ebf1;
+
+  border-radius: 9px;
+}
+
+
+.settings2-option > div:first-child {
+  display: flex;
+  flex-direction: column;
+}
+
+
+.settings2-option strong {
+  color: #334d67;
+
+  font-size: 9px;
+}
+
+
+.settings2-option > div:first-child > span {
+  margin-top: 3px;
+
+  color: #8998a8;
+
+  font-size: 7px;
+}
+
+
+/* =========================================================
+   TOGGLE
+========================================================= */
+
+.settings2-toggle {
+  position: relative;
+
+  width: 39px;
+  height: 22px;
+
+  flex-shrink: 0;
+
+  padding: 0;
+
+  border: none;
+
+  border-radius: 30px;
+
+  background: #c9d3dc;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease;
+}
+
+
+.settings2-toggle > span {
+  position: absolute;
+
+  top: 3px;
+  left: 3px;
+
+  width: 16px;
+  height: 16px;
+
+  border-radius: 50%;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 2px 4px
+    rgba(25, 49, 73, 0.18);
+
+  transition:
+    transform 0.2s ease;
+}
+
+
+.settings2-toggle.active {
+  background: #147be0;
+}
+
+
+.settings2-toggle.active > span {
+  transform:
+    translateX(17px);
+}
+
+
+/* =========================================================
+   LOCATION
+========================================================= */
+
+.settings2-location-banner {
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+
+  padding: 12px;
+
+  margin-bottom: 15px;
+
+  border: 1px solid #dcebf5;
+
+  border-radius: 9px;
+
+  background:
+    linear-gradient(
+      120deg,
+      #edf8ff,
+      #f8fcff
+    );
+}
+
+
+.settings2-location-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 65px;
+  height: 57px;
+
+  flex-shrink: 0;
+
+  border-radius: 8px;
+
+  background: #ffffff;
+
+  font-size: 21px;
+}
+
+
+.settings2-location-banner
+> div:last-child {
+  display: flex;
+  flex-direction: column;
+}
+
+
+.settings2-location-banner small {
+  color: #8093a5;
+
+  font-size: 7px;
+}
+
+
+.settings2-location-banner strong {
+  margin-top: 3px;
+
+  color: #254867;
+
+  font-size: 10px;
+}
+
+
+.settings2-location-banner
+> div:last-child
+> span {
+  margin-top: 3px;
+
+  color: #8395a6;
+
+  font-size: 7px;
+}
+
+
+/* =========================================================
+   MONEY
+========================================================= */
+
+.settings2-money-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 10px;
+
+  margin-bottom: 15px;
+}
+
+
+.settings2-money-grid > div {
+  padding: 11px;
+
+  border-radius: 9px;
+
+  background: #f7f9fc;
+}
+
+
+.settings2-money-grid
+> div
+> span {
+  display: block;
+
+  margin-bottom: 7px;
+
+  color: #536b82;
+
+  font-size: 8px;
+
+  font-weight: 700;
+}
+
+
+.settings2-money-input {
+  display: flex;
+  align-items: center;
+
+  height: 37px;
+
+  overflow: hidden;
+
+  border: 1px solid #d9e3ec;
+
+  border-radius: 7px;
+
+  background: #ffffff;
+}
+
+
+.settings2-money-input svg,
+.settings2-money-input > strong {
+  margin-left: 10px;
+
+  color: #6e4ccc;
+
+  font-size: 11px;
+}
+
+
+.settings2-money-input input {
+  width: 100%;
+
+  min-width: 0;
+
+  padding: 0 8px;
+
+  border: none;
+
+  outline: none;
+
+  color: #405970;
+
+  font-size: 9px;
+}
+
+
+.settings2-money-input
+> strong:last-child {
+  margin:
+    0 10px
+    0 0;
+
+  color: #72869a;
+}
+
+
+/* =========================================================
+   NOTIFICATIONS
+========================================================= */
+
+.settings2-notification-list {
+  display: flex;
+  flex-direction: column;
+
+  gap: 8px;
+}
+
+
+.settings2-notification-list > div {
+  display: grid;
+
+  grid-template-columns:
+    38px
+    1fr
+    auto;
+
+  align-items: center;
+
+  gap: 10px;
+
+  padding: 10px;
+
+  border: 1px solid #e6ebf0;
+
+  border-radius: 9px;
+}
+
+
+.settings2-notification-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 38px;
+  height: 38px;
+
+  border-radius: 9px;
+
+  font-size: 15px;
+}
+
+
+.settings2-notification-icon.blue {
+  background: #e7f2ff;
+  color: #1474df;
+}
+
+
+.settings2-notification-icon.red {
+  background: #ffe6e8;
+  color: #d94551;
+}
+
+
+.settings2-notification-icon.green {
+  background: #e0f7ea;
+  color: #0b9857;
+}
+
+
+.settings2-notification-icon.purple {
+  background: #f0e8ff;
+  color: #7544cf;
+}
+
+
+.settings2-notification-list
+> div
+> div {
+  display: flex;
+  flex-direction: column;
+}
+
+
+.settings2-notification-list strong {
+  color: #334e68;
+
+  font-size: 9px;
+}
+
+
+.settings2-notification-list small {
+  margin-top: 3px;
+
+  color: #8a99a8;
+
+  font-size: 7px;
+}
+
+
+/* =========================================================
+   SECURITY SCORE
+========================================================= */
+
+.settings2-security-score {
+  display: flex;
+  align-items: center;
+
+  gap: 13px;
+
+  padding: 13px;
+
+  margin-bottom: 14px;
+
+  border-radius: 9px;
+
+  background:
+    linear-gradient(
+      120deg,
+      #eef8f3,
+      #f8fcfa
+    );
+}
+
+
+.settings2-security-circle {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+
+  width: 60px;
+  height: 60px;
+
+  padding-top: 17px;
+
+  flex-shrink: 0;
+
+  border-radius: 50%;
+
+  border: 6px solid #23ae6a;
+
+  background: #ffffff;
+}
+
+
+.settings2-security-circle strong {
+  color: #166a45;
+
+  font-size: 17px;
+}
+
+
+.settings2-security-circle span {
+  color: #4c8067;
+
+  font-size: 7px;
+}
+
+
+.settings2-security-score
+> div:last-child
+> strong {
+  color: #28523f;
+
+  font-size: 10px;
+}
+
+
+.settings2-security-score
+> div:last-child
+> p {
+  margin: 4px 0 0;
+
+  color: #748b80;
+
+  font-size: 7px;
+
+  line-height: 1.5;
+}
+
+
+/* =========================================================
+   PASSWORD BUTTON
+========================================================= */
+
+.settings2-password-button {
+  display: flex;
+  align-items: center;
+
+  gap: 8px;
+
+  width: 100%;
+
+  height: 40px;
+
+  padding: 0 11px;
+
+  margin-top: 13px;
+
+  border: 1px solid #d9e4ed;
+
+  border-radius: 8px;
+
+  background: #ffffff;
+
+  color: #3f5b74;
+
+  font-size: 8px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+
+.settings2-password-button svg:last-child {
+  margin-left: auto;
+}
+
+
+.settings2-password-button:hover {
+  background: #f5f9fc;
+}
+
+
+/* =========================================================
+   RESPONSIVE - LAPTOP
+========================================================= */
+
+@media (max-width: 1200px) {
+
+  .settings2-account-status {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 991px) {
+
+  .settings2-page {
+    padding:
+      22px
+      18px
+      35px;
+  }
+
+
+  .settings2-admin-card {
+    align-items: flex-start;
+
+    flex-direction: column;
+  }
+
+
+  .settings2-account-status {
+    width: 100%;
+
+    grid-template-columns:
+      repeat(
+        3,
+        minmax(0, 1fr)
+      );
+  }
+
+
+  .settings2-grid {
+    grid-template-columns: 1fr;
+  }
+
+
+  .settings2-business-card {
+    grid-column: auto;
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 576px) {
+
+  .settings2-page {
+    padding:
+      18px
+      12px
+      30px;
+  }
+
+
+  .settings2-header {
+    align-items: stretch;
+
+    flex-direction: column;
+  }
+
+
+  .settings2-header h1 {
+    font-size: 22px;
+  }
+
+
+  .settings2-header-actions {
+    display: grid;
+
+    grid-template-columns:
+      1fr
+      1fr;
+  }
+
+
+  .settings2-reset,
+  .settings2-save {
+    width: 100%;
+  }
+
+
+  .settings2-admin-card {
+    padding: 15px;
+  }
+
+
+  .settings2-account-status {
+    grid-template-columns: 1fr;
+  }
+
+
+  .settings2-card {
+    padding: 14px;
+  }
+
+
+  .settings2-form-grid,
+  .settings2-money-grid {
+    grid-template-columns: 1fr;
+  }
+
+
+  .settings2-field.full {
+    grid-column: auto;
+  }
+
+
+  .settings2-small-field {
+    align-items: flex-start;
+
+    flex-direction: column;
+  }
+
+
+  .settings2-unit-input {
+    width: 100%;
+  }
+
+
+  .settings2-location-banner {
+    align-items: flex-start;
+  }
+
+}

@@ -1,0 +1,1081 @@
+/* =========================================================
+   CUSTOMER PAGE
+========================================================= */
+
+.customer-page {
+  width: 100%;
+  min-width: 0;
+
+  padding: 27px;
+
+  background: #f5f8fc;
+}
+
+
+/* =========================================================
+   PAGE HEADER
+========================================================= */
+
+.customer-page-header {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 20px;
+
+  margin-bottom: 22px;
+}
+
+
+.customer-breadcrumb {
+  margin: 0 0 7px;
+
+  color: #8493a6;
+
+  font-size: 10px;
+}
+
+
+.customer-page-header h1 {
+  margin: 0;
+
+  color: #15345d;
+
+  font-size: 29px;
+
+  font-weight: 800;
+}
+
+
+.customer-header-description {
+  margin: 7px 0 0;
+
+  color: #6e8095;
+
+  font-size: 12px;
+}
+
+
+/* =========================================================
+   ADD CUSTOMER
+========================================================= */
+
+.customer-add-button {
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 8px;
+
+  height: 44px;
+
+  padding: 0 18px;
+
+  border: none;
+
+  border-radius: 9px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #1989f3,
+      #0869d7
+    );
+
+  color: #ffffff;
+
+  font-size: 11px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 7px 17px
+    rgba(
+      9,
+      108,
+      216,
+      0.18
+    );
+
+  transition:
+    transform 0.2s ease;
+}
+
+
+.customer-add-button:hover {
+  transform:
+    translateY(-1px);
+}
+
+
+.customer-add-button svg {
+  font-size: 17px;
+}
+
+
+/* =========================================================
+   STATS
+========================================================= */
+
+.customer-stats {
+  display: grid;
+
+  grid-template-columns:
+    repeat(
+      4,
+      minmax(0, 1fr)
+    );
+
+  gap: 14px;
+
+  margin-bottom: 17px;
+}
+
+
+.customer-stat-card {
+  display: flex;
+
+  align-items: center;
+
+  gap: 13px;
+
+  min-height: 105px;
+
+  padding: 17px;
+
+  border:
+    1px solid #e0e8f0;
+
+  border-radius: 12px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 3px 12px
+    rgba(
+      27,
+      54,
+      83,
+      0.025
+    );
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+
+.customer-stat-card:hover {
+  transform:
+    translateY(-2px);
+
+  box-shadow:
+    0 8px 20px
+    rgba(
+      27,
+      54,
+      83,
+      0.06
+    );
+}
+
+
+/* =========================================================
+   STAT ICON
+========================================================= */
+
+.customer-stat-icon {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  width: 48px;
+
+  height: 48px;
+
+  flex-shrink: 0;
+
+  border-radius: 12px;
+
+  font-size: 21px;
+}
+
+
+.customer-stat-icon.blue {
+  background: #e7f2ff;
+
+  color: #1474df;
+}
+
+
+.customer-stat-icon.green {
+  background: #e1f8ec;
+
+  color: #0c9b58;
+}
+
+
+.customer-stat-icon.purple {
+  background: #f0e8ff;
+
+  color: #7943d6;
+}
+
+
+.customer-stat-icon.red {
+  background: #ffe7e9;
+
+  color: #db4651;
+}
+
+
+.customer-stat-card > div:last-child {
+  display: flex;
+
+  flex-direction: column;
+}
+
+
+.customer-stat-card span {
+  color: #6c8097;
+
+  font-size: 10px;
+}
+
+
+.customer-stat-card strong {
+  margin-top: 4px;
+
+  color: #17365f;
+
+  font-size: 24px;
+}
+
+
+.customer-stat-card small {
+  margin-top: 3px;
+
+  color: #91a0b0;
+
+  font-size: 8px;
+}
+
+
+/* =========================================================
+   FILTER CARD
+========================================================= */
+
+.customer-filter-card {
+  display: grid;
+
+  grid-template-columns:
+    minmax(260px, 1.6fr)
+    minmax(150px, 0.7fr)
+    minmax(160px, 0.7fr)
+    auto;
+
+  gap: 10px;
+
+  padding: 13px;
+
+  margin-bottom: 17px;
+
+  border:
+    1px solid #e0e8ef;
+
+  border-radius: 11px;
+
+  background: #ffffff;
+}
+
+
+/* =========================================================
+   SEARCH
+========================================================= */
+
+.customer-search {
+  position: relative;
+}
+
+
+.customer-search > svg {
+  position: absolute;
+
+  top: 50%;
+
+  left: 13px;
+
+  transform:
+    translateY(-50%);
+
+  color: #71869e;
+
+  font-size: 16px;
+
+  pointer-events: none;
+}
+
+
+.customer-search input {
+  width: 100%;
+
+  height: 42px;
+
+  padding:
+    0 12px
+    0 39px;
+
+  border:
+    1px solid #d9e3ec;
+
+  border-radius: 8px;
+
+  outline: none;
+
+  background: #fbfdff;
+
+  color: #3c5570;
+
+  font-size: 10px;
+}
+
+
+.customer-search input:focus {
+  border-color: #2287e9;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 0 0 3px
+    rgba(
+      34,
+      135,
+      233,
+      0.06
+    );
+}
+
+
+/* =========================================================
+   FILTER SELECT
+========================================================= */
+
+.customer-filter-card select {
+  width: 100%;
+
+  height: 42px;
+
+  padding: 0 11px;
+
+  border:
+    1px solid #d9e3ec;
+
+  border-radius: 8px;
+
+  outline: none;
+
+  background: #fbfdff;
+
+  color: #49617b;
+
+  font-size: 10px;
+
+  cursor: pointer;
+}
+
+
+.customer-filter-card select:focus {
+  border-color: #2287e9;
+}
+
+
+/* =========================================================
+   RESET
+========================================================= */
+
+.customer-reset-button {
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 6px;
+
+  min-width: 85px;
+
+  height: 42px;
+
+  padding: 0 13px;
+
+  border:
+    1px solid #d9e3ec;
+
+  border-radius: 8px;
+
+  background: #ffffff;
+
+  color: #4c657f;
+
+  font-size: 10px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+
+.customer-reset-button:hover {
+  background: #f2f7fb;
+}
+
+
+/* =========================================================
+   TABLE CARD
+========================================================= */
+
+.customer-table-card {
+  overflow: hidden;
+
+  border:
+    1px solid #e0e8ef;
+
+  border-radius: 12px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 3px 12px
+    rgba(
+      27,
+      54,
+      83,
+      0.025
+    );
+}
+
+
+/* =========================================================
+   TABLE HEADING
+========================================================= */
+
+.customer-table-heading {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 15px;
+
+  min-height: 72px;
+
+  padding: 16px 18px;
+
+  border-bottom:
+    1px solid #e7edf3;
+}
+
+
+.customer-table-heading h3 {
+  margin: 0;
+
+  color: #17365d;
+
+  font-size: 15px;
+}
+
+
+.customer-table-heading p {
+  margin: 4px 0 0;
+
+  color: #7c8da0;
+
+  font-size: 9px;
+}
+
+
+.customer-table-heading > span {
+  color: #7a8ca0;
+
+  font-size: 9px;
+}
+
+
+/* =========================================================
+   TABLE
+========================================================= */
+
+.customer-table-wrapper {
+  width: 100%;
+
+  overflow-x: auto;
+}
+
+
+.customer-table {
+  width: 100%;
+
+  min-width: 1150px;
+
+  border-collapse: collapse;
+}
+
+
+.customer-table thead {
+  background:
+    linear-gradient(
+      180deg,
+      #f7f9fc,
+      #f1f5f9
+    );
+}
+
+
+.customer-table th {
+  padding: 13px 15px;
+
+  color: #687d94;
+
+  font-size: 8px;
+
+  font-weight: 800;
+
+  text-align: left;
+
+  text-transform: uppercase;
+
+  letter-spacing: 0.3px;
+
+  white-space: nowrap;
+}
+
+
+.customer-table td {
+  padding: 14px 15px;
+
+  border-bottom:
+    1px solid #e9eef3;
+
+  color: #3d5670;
+
+  font-size: 9px;
+
+  vertical-align: middle;
+}
+
+
+.customer-table tbody tr {
+  transition:
+    background 0.2s ease;
+}
+
+
+.customer-table tbody tr:hover {
+  background: #f8fbff;
+}
+
+
+.customer-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+
+/* =========================================================
+   PROFILE
+========================================================= */
+
+.customer-profile {
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+}
+
+
+.customer-avatar {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  width: 42px;
+
+  height: 42px;
+
+  flex-shrink: 0;
+
+  border-radius: 11px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #e8f3ff,
+      #d9ebff
+    );
+
+  color: #176bc1;
+
+  font-size: 10px;
+
+  font-weight: 800;
+}
+
+
+.customer-profile > div:last-child {
+  display: flex;
+
+  flex-direction: column;
+}
+
+
+.customer-profile strong {
+  color: #243f5e;
+
+  font-size: 10px;
+}
+
+
+.customer-profile span {
+  margin-top: 2px;
+
+  color: #1474d6;
+
+  font-size: 8px;
+
+  font-weight: 700;
+}
+
+
+.customer-profile small {
+  margin-top: 4px;
+
+  color: #8a9bad;
+
+  font-size: 8px;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   CONTACT
+========================================================= */
+
+.customer-contact {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 6px;
+}
+
+
+.customer-contact span {
+  display: flex;
+
+  align-items: center;
+
+  gap: 5px;
+
+  color: #60778f;
+
+  white-space: nowrap;
+}
+
+
+.customer-contact svg {
+  flex-shrink: 0;
+
+  color: #7891a9;
+
+  font-size: 11px;
+}
+
+
+/* =========================================================
+   LOCATION
+========================================================= */
+
+.customer-location {
+  display: flex;
+
+  align-items: center;
+
+  gap: 5px;
+
+  white-space: nowrap;
+}
+
+
+.customer-location svg {
+  color: #2a70af;
+
+  font-size: 12px;
+}
+
+
+/* =========================================================
+   BOOKING COUNT
+========================================================= */
+
+.customer-booking-count {
+  display: flex;
+
+  flex-direction: column;
+}
+
+
+.customer-booking-count strong {
+  color: #173b63;
+
+  font-size: 13px;
+}
+
+
+.customer-booking-count span {
+  margin-top: 2px;
+
+  color: #8a9bac;
+
+  font-size: 8px;
+}
+
+
+/* =========================================================
+   TOTAL SPENT
+========================================================= */
+
+.customer-spent {
+  color: #0b8050;
+
+  font-size: 11px;
+}
+
+
+/* =========================================================
+   LAST BOOKING
+========================================================= */
+
+.customer-last-booking {
+  color: #5f758c;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   STATUS
+========================================================= */
+
+.customer-status {
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  min-width: 62px;
+
+  min-height: 27px;
+
+  padding: 5px 10px;
+
+  border-radius: 30px;
+
+  font-size: 8px;
+
+  font-weight: 700;
+}
+
+
+.customer-status.active {
+  background: #def7e9;
+
+  color: #07844a;
+}
+
+
+.customer-status.new {
+  background: #e2efff;
+
+  color: #136dcc;
+}
+
+
+.customer-status.blocked {
+  background: #ffe4e6;
+
+  color: #d43a46;
+}
+
+
+/* =========================================================
+   ACTIONS
+========================================================= */
+
+.customer-actions {
+  display: flex;
+
+  align-items: center;
+
+  gap: 5px;
+}
+
+
+.customer-actions button {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  width: 31px;
+
+  height: 31px;
+
+  padding: 0;
+
+  border:
+    1px solid #dce6ef;
+
+  border-radius: 7px;
+
+  background: #ffffff;
+
+  cursor: pointer;
+}
+
+
+.customer-view-button {
+  color: #0875dd;
+}
+
+
+.customer-more-button {
+  color: #60768e;
+}
+
+
+.customer-actions button:hover {
+  background: #f1f7fc;
+}
+
+
+/* =========================================================
+   EMPTY STATE
+========================================================= */
+
+.customer-empty-cell {
+  padding: 0 !important;
+}
+
+
+.customer-empty-state {
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+
+  min-height: 300px;
+
+  padding: 30px;
+
+  text-align: center;
+}
+
+
+.customer-empty-state > svg {
+  color: #a5b9cc;
+
+  font-size: 34px;
+}
+
+
+.customer-empty-state h3 {
+  margin: 13px 0 5px;
+
+  color: #344d68;
+
+  font-size: 14px;
+}
+
+
+.customer-empty-state p {
+  margin: 0;
+
+  color: #8394a6;
+
+  font-size: 10px;
+}
+
+
+.customer-empty-state button {
+  margin-top: 15px;
+
+  padding: 8px 14px;
+
+  border:
+    1px solid #cae0f5;
+
+  border-radius: 7px;
+
+  background: #eff7ff;
+
+  color: #0c6fc9;
+
+  font-size: 9px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+
+/* =========================================================
+   TABLE SCROLLBAR
+========================================================= */
+
+.customer-table-wrapper::-webkit-scrollbar {
+  height: 6px;
+}
+
+
+.customer-table-wrapper::-webkit-scrollbar-thumb {
+  border-radius: 20px;
+
+  background: #cad7e4;
+}
+
+
+/* =========================================================
+   LAPTOP
+========================================================= */
+
+@media (max-width: 1200px) {
+
+  .customer-filter-card {
+    grid-template-columns:
+      repeat(
+        2,
+        minmax(0, 1fr)
+      );
+  }
+
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 991px) {
+
+  .customer-page {
+    padding:
+      22px
+      18px
+      35px;
+  }
+
+
+  .customer-stats {
+    grid-template-columns:
+      repeat(
+        2,
+        minmax(0, 1fr)
+      );
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 576px) {
+
+  .customer-page {
+    padding:
+      18px
+      12px
+      30px;
+  }
+
+
+  .customer-page-header {
+    align-items: stretch;
+
+    flex-direction: column;
+  }
+
+
+  .customer-page-header h1 {
+    font-size: 23px;
+  }
+
+
+  .customer-add-button {
+    width: 100%;
+  }
+
+
+  .customer-stats {
+    grid-template-columns:
+      1fr
+      1fr;
+
+    gap: 9px;
+  }
+
+
+  .customer-stat-card {
+    min-height: 95px;
+
+    padding: 12px;
+
+    gap: 9px;
+  }
+
+
+  .customer-stat-icon {
+    width: 40px;
+
+    height: 40px;
+
+    font-size: 18px;
+  }
+
+
+  .customer-stat-card strong {
+    font-size: 20px;
+  }
+
+
+  .customer-filter-card {
+    grid-template-columns:
+      1fr;
+  }
+
+
+  .customer-table-heading {
+    align-items: flex-start;
+
+    flex-direction: column;
+  }
+
+}

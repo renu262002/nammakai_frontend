@@ -1,0 +1,1316 @@
+/* =========================================================
+   COMPLAINTS PAGE
+========================================================= */
+
+.complaints-page {
+  width: 100%;
+  min-width: 0;
+
+  padding: 27px;
+
+  background: #f5f8fc;
+}
+
+
+/* =========================================================
+   PAGE HEADER
+========================================================= */
+
+.complaints-page-header {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 20px;
+
+  margin-bottom: 22px;
+}
+
+
+.complaints-breadcrumb {
+  margin: 0 0 7px;
+
+  color: #8493a6;
+
+  font-size: 10px;
+}
+
+
+.complaints-page-header h1 {
+  margin: 0;
+
+  color: #15345d;
+
+  font-size: 29px;
+
+  font-weight: 800;
+}
+
+
+.complaints-header-description {
+  margin: 7px 0 0;
+
+  color: #6e8095;
+
+  font-size: 12px;
+}
+
+
+/* =========================================================
+   ESCALATED BUTTON
+========================================================= */
+
+.complaints-escalated-button {
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 8px;
+
+  height: 44px;
+
+  padding: 0 18px;
+
+  border: none;
+
+  border-radius: 9px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #f05a65,
+      #d93845
+    );
+
+  color: #ffffff;
+
+  font-size: 10px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 7px 17px
+    rgba(
+      215,
+      55,
+      68,
+      0.18
+    );
+
+  transition:
+    transform 0.2s ease;
+}
+
+
+.complaints-escalated-button:hover {
+  transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   STATS
+========================================================= */
+
+.complaints-stats {
+  display: grid;
+
+  grid-template-columns:
+    repeat(
+      4,
+      minmax(0, 1fr)
+    );
+
+  gap: 14px;
+
+  margin-bottom: 17px;
+}
+
+
+.complaints-stat-card {
+  display: flex;
+
+  align-items: center;
+
+  gap: 13px;
+
+  min-height: 104px;
+
+  padding: 17px;
+
+  border:
+    1px solid #e0e8f0;
+
+  border-radius: 12px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 3px 12px
+    rgba(
+      27,
+      54,
+      83,
+      0.025
+    );
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+
+.complaints-stat-card:hover {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 8px 20px
+    rgba(
+      27,
+      54,
+      83,
+      0.06
+    );
+}
+
+
+.complaints-stat-icon {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  width: 48px;
+
+  height: 48px;
+
+  flex-shrink: 0;
+
+  border-radius: 12px;
+
+  font-size: 21px;
+}
+
+
+.complaints-stat-icon.blue {
+  background: #e7f2ff;
+
+  color: #1474df;
+}
+
+
+.complaints-stat-icon.orange {
+  background: #fff1dc;
+
+  color: #df8913;
+}
+
+
+.complaints-stat-icon.red {
+  background: #ffe5e7;
+
+  color: #da414d;
+}
+
+
+.complaints-stat-icon.green {
+  background: #e0f8eb;
+
+  color: #0a9d58;
+}
+
+
+.complaints-stat-card > div:last-child {
+  display: flex;
+
+  flex-direction: column;
+}
+
+
+.complaints-stat-card span {
+  color: #6c8097;
+
+  font-size: 10px;
+}
+
+
+.complaints-stat-card strong {
+  margin-top: 4px;
+
+  color: #17365f;
+
+  font-size: 24px;
+}
+
+
+.complaints-stat-card small {
+  margin-top: 3px;
+
+  color: #91a0b0;
+
+  font-size: 8px;
+}
+
+
+/* =========================================================
+   STATUS TABS
+========================================================= */
+
+.complaints-tabs {
+  display: flex;
+
+  align-items: center;
+
+  gap: 7px;
+
+  padding: 8px;
+
+  margin-bottom: 13px;
+
+  overflow-x: auto;
+
+  border:
+    1px solid #e0e7ee;
+
+  border-radius: 11px;
+
+  background: #ffffff;
+}
+
+
+.complaints-tabs button {
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 7px;
+
+  min-height: 38px;
+
+  padding: 0 13px;
+
+  flex-shrink: 0;
+
+  border: none;
+
+  border-radius: 7px;
+
+  background: transparent;
+
+  color: #506a84;
+
+  font-size: 9px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+
+.complaints-tabs button:hover {
+  background: #f3f7fb;
+}
+
+
+.complaints-tabs button span {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  min-width: 21px;
+
+  height: 20px;
+
+  padding: 0 5px;
+
+  border-radius: 20px;
+
+  background: #edf2f7;
+
+  color: #687c90;
+
+  font-size: 8px;
+}
+
+
+.complaints-tabs button.active {
+  background: #e8f3ff;
+
+  color: #096fcf;
+}
+
+
+.complaints-tabs button.active span {
+  background: #1177db;
+
+  color: #ffffff;
+}
+
+
+/* =========================================================
+   FILTER BAR
+========================================================= */
+
+.complaints-filter-bar {
+  display: grid;
+
+  grid-template-columns:
+    minmax(260px, 1.5fr)
+    minmax(170px, 0.8fr)
+    minmax(150px, 0.7fr)
+    auto;
+
+  gap: 10px;
+
+  padding: 13px;
+
+  margin-bottom: 18px;
+
+  border:
+    1px solid #e0e8ef;
+
+  border-radius: 11px;
+
+  background: #ffffff;
+}
+
+
+/* =========================================================
+   SEARCH
+========================================================= */
+
+.complaints-search {
+  position: relative;
+}
+
+
+.complaints-search > svg {
+  position: absolute;
+
+  top: 50%;
+
+  left: 13px;
+
+  transform: translateY(-50%);
+
+  color: #71869e;
+
+  font-size: 15px;
+
+  pointer-events: none;
+}
+
+
+.complaints-search input {
+  width: 100%;
+
+  height: 42px;
+
+  padding:
+    0 12px
+    0 39px;
+
+  border:
+    1px solid #d9e3ec;
+
+  border-radius: 8px;
+
+  outline: none;
+
+  background: #fbfdff;
+
+  color: #3c5570;
+
+  font-size: 10px;
+}
+
+
+.complaints-search input:focus {
+  border-color: #2287e9;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 0 0 3px
+    rgba(
+      34,
+      135,
+      233,
+      0.06
+    );
+}
+
+
+/* =========================================================
+   FILTER SELECT
+========================================================= */
+
+.complaints-filter-bar select {
+  width: 100%;
+
+  height: 42px;
+
+  padding: 0 11px;
+
+  border:
+    1px solid #d9e3ec;
+
+  border-radius: 8px;
+
+  outline: none;
+
+  background: #fbfdff;
+
+  color: #49617b;
+
+  font-size: 10px;
+
+  cursor: pointer;
+}
+
+
+/* =========================================================
+   RESET
+========================================================= */
+
+.complaints-reset-button {
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 6px;
+
+  min-width: 85px;
+
+  height: 42px;
+
+  padding: 0 13px;
+
+  border:
+    1px solid #d9e3ec;
+
+  border-radius: 8px;
+
+  background: #ffffff;
+
+  color: #4c657f;
+
+  font-size: 9px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+
+.complaints-reset-button:hover {
+  background: #f2f7fb;
+}
+
+
+/* =========================================================
+   LIST HEADING
+========================================================= */
+
+.complaints-list-heading {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 10px;
+
+  margin-bottom: 11px;
+
+  padding: 0 3px;
+}
+
+
+.complaints-list-heading h2 {
+  margin: 0;
+
+  color: #17365d;
+
+  font-size: 16px;
+}
+
+
+.complaints-list-heading p {
+  margin: 4px 0 0;
+
+  color: #7c8da0;
+
+  font-size: 9px;
+}
+
+
+.complaints-list-heading > span {
+  color: #7c8da0;
+
+  font-size: 9px;
+}
+
+
+/* =========================================================
+   COMPLAINT LIST
+========================================================= */
+
+.complaints-list {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 10px;
+}
+
+
+/* =========================================================
+   COMPLAINT CARD
+========================================================= */
+
+.complaint-card {
+  position: relative;
+
+  display: grid;
+
+  grid-template-columns:
+    175px
+    minmax(300px, 1fr)
+    125px
+    115px;
+
+  align-items: center;
+
+  gap: 16px;
+
+  min-width: 0;
+
+  padding:
+    17px 17px 17px 20px;
+
+  overflow: hidden;
+
+  border:
+    1px solid #e0e8ef;
+
+  border-radius: 12px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 3px 11px
+    rgba(
+      23,
+      52,
+      82,
+      0.025
+    );
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+
+.complaint-card::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  bottom: 0;
+  left: 0;
+
+  width: 4px;
+}
+
+
+.complaint-card.priority-high::before {
+  background: #e44550;
+}
+
+
+.complaint-card.priority-medium::before {
+  background: #e9a21b;
+}
+
+
+.complaint-card.priority-low::before {
+  background: #338be2;
+}
+
+
+.complaint-card:hover {
+  transform: translateY(-1px);
+
+  box-shadow:
+    0 7px 19px
+    rgba(
+      23,
+      52,
+      82,
+      0.06
+    );
+}
+
+
+/* =========================================================
+   CUSTOMER
+========================================================= */
+
+.complaint-customer {
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  min-width: 0;
+}
+
+
+.complaint-avatar {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  width: 43px;
+
+  height: 43px;
+
+  flex-shrink: 0;
+
+  border-radius: 11px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #e6f2ff,
+      #d4e8ff
+    );
+
+  color: #176cc1;
+
+  font-size: 10px;
+
+  font-weight: 800;
+}
+
+
+.complaint-customer > div:last-child {
+  display: flex;
+
+  flex-direction: column;
+
+  min-width: 0;
+}
+
+
+.complaint-customer strong {
+  overflow: hidden;
+
+  color: #29435f;
+
+  font-size: 10px;
+
+  text-overflow: ellipsis;
+
+  white-space: nowrap;
+}
+
+
+.complaint-customer span {
+  margin-top: 3px;
+
+  color: #1673ca;
+
+  font-size: 8px;
+
+  font-weight: 700;
+}
+
+
+.complaint-customer small {
+  display: flex;
+
+  align-items: center;
+
+  gap: 4px;
+
+  margin-top: 6px;
+
+  color: #8797a8;
+
+  font-size: 8px;
+}
+
+
+/* =========================================================
+   COMPLAINT CONTENT
+========================================================= */
+
+.complaint-content {
+  min-width: 0;
+}
+
+
+.complaint-title-row {
+  display: flex;
+
+  align-items: flex-start;
+
+  justify-content: space-between;
+
+  gap: 10px;
+}
+
+
+.complaint-title-row h3 {
+  margin: 0;
+
+  color: #243f5d;
+
+  font-size: 11px;
+}
+
+
+.complaint-category {
+  display: inline-block;
+
+  margin-top: 5px;
+
+  padding:
+    4px 7px;
+
+  border-radius: 5px;
+
+  background: #edf4fb;
+
+  color: #53728f;
+
+  font-size: 7px;
+
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   PRIORITY
+========================================================= */
+
+.complaint-priority {
+  display: inline-flex;
+
+  flex-shrink: 0;
+
+  padding:
+    5px 8px;
+
+  border-radius: 20px;
+
+  font-size: 7px;
+
+  font-weight: 800;
+
+  text-transform: uppercase;
+}
+
+
+.complaint-priority.high {
+  background: #ffe3e6;
+
+  color: #d43c47;
+}
+
+
+.complaint-priority.medium {
+  background: #fff1d9;
+
+  color: #b87608;
+}
+
+
+.complaint-priority.low {
+  background: #e3f0ff;
+
+  color: #176dc2;
+}
+
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.complaint-description {
+  margin:
+    9px 0;
+
+  color: #61768d;
+
+  font-size: 9px;
+
+  line-height: 1.55;
+}
+
+
+/* =========================================================
+   META
+========================================================= */
+
+.complaint-meta {
+  display: flex;
+
+  align-items: center;
+
+  flex-wrap: wrap;
+
+  gap:
+    6px 13px;
+}
+
+
+.complaint-meta span {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 4px;
+
+  color: #8393a4;
+
+  font-size: 8px;
+}
+
+
+.complaint-booking-id {
+  padding:
+    4px 7px;
+
+  border-radius: 5px;
+
+  background: #edf6ff;
+
+  color: #1571c7 !important;
+
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   STATUS
+========================================================= */
+
+.complaint-status-area {
+  display: flex;
+
+  justify-content: flex-start;
+}
+
+
+.complaint-status {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 5px;
+
+  padding:
+    6px 10px;
+
+  border-radius: 20px;
+
+  font-size: 8px;
+
+  font-weight: 700;
+
+  white-space: nowrap;
+}
+
+
+.complaint-status i {
+  width: 6px;
+
+  height: 6px;
+
+  border-radius: 50%;
+}
+
+
+.complaint-status.open {
+  background: #e2efff;
+
+  color: #136dcb;
+}
+
+
+.complaint-status.open i {
+  background: #1878d4;
+}
+
+
+.complaint-status.in-review {
+  background: #fff1d9;
+
+  color: #ba7506;
+}
+
+
+.complaint-status.in-review i {
+  background: #dc8c10;
+}
+
+
+.complaint-status.escalated {
+  background: #ffe2e5;
+
+  color: #d23845;
+}
+
+
+.complaint-status.escalated i {
+  background: #dc4651;
+}
+
+
+.complaint-status.resolved {
+  background: #ddf7e8;
+
+  color: #07844b;
+}
+
+
+.complaint-status.resolved i {
+  background: #0aa65d;
+}
+
+
+/* =========================================================
+   ACTIONS
+========================================================= */
+
+.complaint-actions {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: flex-end;
+
+  gap: 5px;
+}
+
+
+.complaint-actions button {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  width: 31px;
+
+  height: 31px;
+
+  padding: 0;
+
+  border:
+    1px solid #dce5ed;
+
+  border-radius: 7px;
+
+  background: #ffffff;
+
+  cursor: pointer;
+}
+
+
+.complaint-view-button {
+  color: #0872d5;
+}
+
+
+.complaint-message-button {
+  color: #0c945a;
+}
+
+
+.complaint-more-button {
+  color: #60748a;
+}
+
+
+.complaint-actions button:hover {
+  background: #f1f7fc;
+}
+
+
+/* =========================================================
+   EMPTY STATE
+========================================================= */
+
+.complaints-empty-state {
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+
+  min-height: 290px;
+
+  padding: 30px;
+
+  border:
+    1px solid #e0e8ef;
+
+  border-radius: 12px;
+
+  background: #ffffff;
+
+  text-align: center;
+}
+
+
+.complaints-empty-state > svg {
+  color: #a5b9cc;
+
+  font-size: 35px;
+}
+
+
+.complaints-empty-state h3 {
+  margin:
+    13px 0 5px;
+
+  color: #344d68;
+
+  font-size: 14px;
+}
+
+
+.complaints-empty-state p {
+  margin: 0;
+
+  color: #8394a6;
+
+  font-size: 10px;
+}
+
+
+.complaints-empty-state button {
+  margin-top: 15px;
+
+  padding:
+    8px 14px;
+
+  border:
+    1px solid #cae0f5;
+
+  border-radius: 7px;
+
+  background: #eff7ff;
+
+  color: #0c6fc9;
+
+  font-size: 9px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+
+/* =========================================================
+   LAPTOP
+========================================================= */
+
+@media (max-width: 1350px) {
+
+  .complaints-filter-bar {
+    grid-template-columns:
+      repeat(
+        2,
+        minmax(0, 1fr)
+      );
+  }
+
+
+  .complaint-card {
+    grid-template-columns:
+      165px
+      minmax(280px, 1fr)
+      110px;
+  }
+
+
+  .complaint-actions {
+    grid-column:
+      2 / 4;
+  }
+
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 991px) {
+
+  .complaints-page {
+    padding:
+      22px
+      18px
+      35px;
+  }
+
+
+  .complaints-stats {
+    grid-template-columns:
+      repeat(
+        2,
+        minmax(0, 1fr)
+      );
+  }
+
+
+  .complaint-card {
+    grid-template-columns:
+      160px
+      1fr;
+  }
+
+
+  .complaint-status-area {
+    grid-column: 1;
+  }
+
+
+  .complaint-actions {
+    grid-column: 2;
+
+    justify-content: flex-start;
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 576px) {
+
+  .complaints-page {
+    padding:
+      18px
+      12px
+      30px;
+  }
+
+
+  .complaints-page-header {
+    align-items: stretch;
+
+    flex-direction: column;
+  }
+
+
+  .complaints-page-header h1 {
+    font-size: 22px;
+  }
+
+
+  .complaints-escalated-button {
+    width: 100%;
+  }
+
+
+  .complaints-stats {
+    grid-template-columns:
+      1fr
+      1fr;
+
+    gap: 9px;
+  }
+
+
+  .complaints-stat-card {
+    min-height: 95px;
+
+    padding: 12px;
+
+    gap: 9px;
+  }
+
+
+  .complaints-stat-icon {
+    width: 40px;
+
+    height: 40px;
+
+    font-size: 17px;
+  }
+
+
+  .complaints-stat-card strong {
+    font-size: 20px;
+  }
+
+
+  .complaints-stat-card small {
+    display: none;
+  }
+
+
+  .complaints-filter-bar {
+    grid-template-columns: 1fr;
+  }
+
+
+  .complaints-list-heading {
+    align-items: flex-start;
+
+    flex-direction: column;
+  }
+
+
+  .complaint-card {
+    grid-template-columns: 1fr;
+
+    gap: 13px;
+  }
+
+
+  .complaint-title-row {
+    align-items: flex-start;
+  }
+
+
+  .complaint-status-area {
+    grid-column: auto;
+  }
+
+
+  .complaint-actions {
+    grid-column: auto;
+
+    justify-content: flex-start;
+  }
+
+}
